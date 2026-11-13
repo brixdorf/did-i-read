@@ -4,7 +4,7 @@
 </div>
 
 A personal habit tracker to log daily newspaper and book reading.
-Built with React, Node.js, Express, and SQLite. Deployed at [didiread.romitraj.dev](https://didiread.romitraj.dev).
+Built with React, Node.js, Express, and SQLite.
 
 ## Tech Stack
 
